@@ -1,0 +1,54 @@
+{
+	"name": "@morgs32/ink-components",
+	"version": "0.0.0",
+	"license": "MIT",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"format": "oxfmt --write src",
+		"format:check": "oxfmt src",
+		"lint": "oxlint --deny-warnings",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest"
+	},
+	"peerDependencies": {
+		"@inkjs/ui": ">=1.0.0",
+		"ink": ">=4.0.0",
+		"react": ">=18.0.0"
+	},
+	"dependencies": {
+		"@zerospin/error": "^2.1.2",
+		"figures": "^5.0.0"
+	},
+	"devDependencies": {
+		"@inkjs/ui": "^1.0.0",
+		"@sindresorhus/tsconfig": "^3.0.1",
+		"@types/node": "^22.12.0",
+		"@types/react": "^18.0.32",
+		"effect": "^3.19.15",
+		"ink": "^4.1.0",
+		"ink-testing-library": "^3.0.0",
+		"oxfmt": "^0.27.0",
+		"oxlint": "^1.42.0",
+		"react": "^18.2.0",
+		"tsup": "^8.0.0",
+		"typescript": "^5.0.3",
+		"vitest": "^3.2.4"
+	}
+}
