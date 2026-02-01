@@ -23,8 +23,6 @@ export {
 export {
   PromptStep,
   PromptNextStep,
-  PromptStepError,
-  PromptStepLoading,
   PromptStepPrompt,
   PromptStepSuccess,
   PromptStepContext,

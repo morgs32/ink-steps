@@ -3,7 +3,7 @@ import { createContext, useCallback, useContext, useState } from 'react';
 
 import { Box, Text } from 'ink';
 
-type IPromptStepContext = 'inputting' | 'submitted'
+export type IPromptStepContext = 'inputting' | 'submitted'
 
 export const PromptStepContext = createContext<IPromptStepContext | null>(null);
 PromptStepContext.displayName = 'PromptStepContext';
